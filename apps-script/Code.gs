@@ -113,6 +113,7 @@ const LANGUAGE_LIST = [
   { code: 'ru', label: 'Russian', tmx: 'ru,rus', use: 'target' },
   { code: 'uk', label: 'Ukrainian', tmx: 'uk,ukr', use: 'target' },
   { code: 'ky', label: 'Kyrgyz', tmx: 'ky,kir', use: 'target' },
+  { code: 'kk', label: 'Kazakh', tmx: 'kk,kaz', use: 'target' },
   // Wildcards-only jobs: written without spaces between words.
   // Japanese is a judgement call: its nouns, most glossary terms, don't
   // inflect, but verbs and adjectives do; remove `inflects: false` to have
